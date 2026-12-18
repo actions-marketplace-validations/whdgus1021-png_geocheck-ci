@@ -1,5 +1,5 @@
 name: "GEOCheck CI"
-description: "Audit AI-search readiness for a URL (robots.txt, llms.txt, JSON-LD, metadata, server-rendered content) and fail the job when the score drops below your gate."
+description: "Audit AI-search readiness (robots.txt, llms.txt, JSON-LD, metadata, server-rendered content) and fail the job when the score drops below your gate."
 author: "OpsStack Lab"
 
 branding:

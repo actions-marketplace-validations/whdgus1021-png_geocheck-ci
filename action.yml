@@ -1,5 +1,5 @@
 name: "GEOCheck CI"
-description: "Audit AI-search readiness (robots.txt, llms.txt, JSON-LD, metadata, server-rendered content)."
+description: "AI search visibility (GEO/AEO) CI check: robots.txt, llms.txt, structured data (JSON-LD), site audit."
 author: "OpsStack Lab"
 
 branding:

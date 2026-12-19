@@ -2,6 +2,12 @@
 
 All notable changes to this project. Format follows Keep a Changelog; versions follow SemVer.
 
+## 1.0.2 — 2026-12-19
+
+### Changed
+- `action.yml` description now reads "AI search visibility (GEO/AEO) CI check: robots.txt, llms.txt, structured data (JSON-LD), site audit." for the GitHub Marketplace listing.
+- README links to the GitHub Marketplace listing.
+
 ## Unreleased
 
 ### Fixed

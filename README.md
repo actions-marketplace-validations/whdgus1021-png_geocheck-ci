@@ -5,6 +5,7 @@
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-1f7a55.svg)](pyproject.toml)
 [![checks](https://img.shields.io/badge/checks-23%20in%205%20areas-1f7a55.svg)](#what-it-checks)
 [![landing](https://img.shields.io/badge/live%20page-whdgus1021--png.github.io%2Fgeocheck--ci-1f7a55.svg)](https://whdgus1021-png.github.io/geocheck-ci/)
+[![GitHub Marketplace](https://img.shields.io/badge/GitHub%20Marketplace-GEOCheck%20CI-1f7a55.svg)](https://github.com/marketplace/actions/geocheck-ci)
 
 **AI-search readiness as a test you can run in CI.**
 
@@ -91,6 +92,8 @@ is the whole tool in one file for machines without pip. The audit is plain HTTP 
 you name.
 
 ## Use in CI
+
+The action is listed on the [GitHub Marketplace](https://github.com/marketplace/actions/geocheck-ci).
 
 ```yaml
 - name: GEOCheck CI
